@@ -1602,7 +1602,8 @@
       "commercial_use": false,
       "attribution_required": true,
       "verified_at": "2026-11-21",
-      "status": "verified"
+      "status": "offline",
+      "status_before_offline": "verified"
     },
     {
       "id": "nps-yell-north-entrance",
