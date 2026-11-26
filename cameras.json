@@ -90,7 +90,8 @@
       "commercial_use": false,
       "attribution_required": true,
       "verified_at": "2026-11-21",
-      "status": "verified"
+      "status": "verified",
+      "indoor": true
     },
     {
       "id": "mba-sea-otters",
@@ -126,7 +127,8 @@
       "commercial_use": false,
       "attribution_required": true,
       "verified_at": "2026-11-21",
-      "status": "verified"
+      "status": "verified",
+      "indoor": true
     },
     {
       "id": "mba-open-sea",
@@ -144,7 +146,8 @@
       "commercial_use": false,
       "attribution_required": true,
       "verified_at": "2026-11-21",
-      "status": "verified"
+      "status": "verified",
+      "indoor": true
     },
     {
       "id": "mba-sharks",
@@ -162,7 +165,8 @@
       "commercial_use": false,
       "attribution_required": true,
       "verified_at": "2026-11-21",
-      "status": "verified"
+      "status": "verified",
+      "indoor": true
     },
     {
       "id": "mba-monterey-bay",
