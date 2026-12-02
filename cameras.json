@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-02",
   "cameras": [
     {
       "id": "explore-tembe-elephants",
@@ -1827,7 +1827,8 @@
       "commercial_use": true,
       "attribution_required": false,
       "verified_at": "2026-11-21",
-      "status": "verified"
+      "status": "offline",
+      "status_before_offline": "verified"
     },
     {
       "id": "ibb-anadolu-hisari",
