@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "cameras": [
     {
       "id": "explore-tembe-elephants",
@@ -2187,7 +2187,8 @@
       "commercial_use": false,
       "attribution_required": true,
       "verified_at": "2026-11-21",
-      "status": "unconfirmed"
+      "status": "offline",
+      "status_before_offline": "unconfirmed"
     },
     {
       "id": "hamburg-port-neuhof",
