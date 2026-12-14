@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "cameras": [
     {
       "id": "explore-tembe-elephants",
@@ -1791,7 +1791,8 @@
       "commercial_use": true,
       "attribution_required": false,
       "verified_at": "2026-11-21",
-      "status": "verified"
+      "status": "offline",
+      "status_before_offline": "verified"
     },
     {
       "id": "usgs-biscuit-basin",
@@ -2187,8 +2188,7 @@
       "commercial_use": false,
       "attribution_required": true,
       "verified_at": "2026-11-21",
-      "status": "offline",
-      "status_before_offline": "unconfirmed"
+      "status": "unconfirmed"
     },
     {
       "id": "hamburg-port-neuhof",
