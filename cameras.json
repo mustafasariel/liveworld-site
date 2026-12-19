@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-19",
   "cameras": [
     {
       "id": "explore-tembe-elephants",
@@ -1103,7 +1103,8 @@
       "commercial_use": false,
       "attribution_required": true,
       "verified_at": "2026-11-21",
-      "status": "verified"
+      "status": "offline",
+      "status_before_offline": "verified"
     },
     {
       "id": "usgs-kilauea-v1",
