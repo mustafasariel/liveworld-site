@@ -1812,8 +1812,7 @@
       "commercial_use": true,
       "attribution_required": false,
       "verified_at": "2026-11-21",
-      "status": "offline",
-      "status_before_offline": "verified"
+      "status": "verified"
     },
     {
       "id": "usgs-black-diamond-pool",
