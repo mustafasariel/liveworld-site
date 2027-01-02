@@ -9128,8 +9128,7 @@
       "commercial_use": false,
       "attribution_required": true,
       "verified_at": "2026-12-31",
-      "status": "offline",
-      "status_before_offline": "unconfirmed"
+      "status": "unconfirmed"
     },
     {
       "id": "deldot-dewey-beach-bellevue-street",
@@ -9147,8 +9146,7 @@
       "commercial_use": false,
       "attribution_required": true,
       "verified_at": "2026-12-31",
-      "status": "offline",
-      "status_before_offline": "unconfirmed"
+      "status": "unconfirmed"
     },
     {
       "id": "deldot-canal-scott-run",
@@ -9510,7 +9508,8 @@
       "commercial_use": true,
       "attribution_required": true,
       "verified_at": "2026-12-31",
-      "status": "verified"
+      "status": "offline",
+      "status_before_offline": "verified"
     },
     {
       "id": "arso-koper-markovec",
